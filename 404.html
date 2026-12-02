@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>جشن عروسی معین و فاطمه | انتقال به دعوتنامه</title>
+    <script>
+      (function () {
+        var path = window.location.pathname || '/';
+        var lower = path.toLowerCase();
+        var targetHash = '#/';
+        if (/\/upload\/?$/.test(lower)) targetHash = '#/upload';
+        else if (/\/details\/?$/.test(lower)) targetHash = '#/details';
+        else if (/\/(qr-tools|qr|admin)\/?$/.test(lower)) targetHash = '#/qr-tools';
+        var base = path.replace(/\/(upload|details|qr-tools|qr|admin)\/?$/i, '/').replace(/\/index\.html$/, '/');
+        if (!base.endsWith('/')) base = base.replace(/\/[^/]*$/, '/') || '/';
+        window.location.replace(window.location.origin + base + targetHash);
+      })();
+    </script>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f4f9ff;
+        color: #142238;
+        font-family: Tahoma, system-ui, -apple-system, sans-serif;
+        text-align: center;
+        padding: 24px;
+      }
+      a {
+        display: inline-block;
+        margin-top: 14px;
+        padding: 10px 20px;
+        border-radius: 12px;
+        background: #2563eb;
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <p>در حال انتقال به دعوتنامه جشن عروسی معین و فاطمه...</p>
+      <a href="./#/">مشاهده صفحه اصلی دعوتنامه</a>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Moein & Fatemeh Wedding",
+  "description": "سامانه دیجیتال دعوتنامه عروسی و اشتراک‌گذاری عکس مهمانان Moein & Fatemeh",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
